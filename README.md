@@ -19,6 +19,10 @@ Oláaaaa! Me chamo Natalia Monteiro, sou uma estudante de Ciência da Computaç�
 
 ---
 
+
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+
 ### 🤖 Linguagens e Tecnologias
 
 <img 
@@ -33,9 +37,9 @@ Oláaaaa! Me chamo Natalia Monteiro, sou uma estudante de Ciência da Computaç�
     align="left" 
     alt="CSS" 
     title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
 />
 <img 
     align="left" 
@@ -52,7 +56,7 @@ Oláaaaa! Me chamo Natalia Monteiro, sou uma estudante de Ciência da Computaç�
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
-    />
+/>
 <img 
     align="left" 
     alt="SQL" 
@@ -88,18 +92,14 @@ Oláaaaa! Me chamo Natalia Monteiro, sou uma estudante de Ciência da Computaç�
     align="left" 
     alt="GitHub Stats" 
     height="200" 
-    style="padding-right: 10px;" 
     src="https://github-readme-stats.vercel.app/api?username=Nataliamonteirom&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
   />
-
-<img 
+  <img 
     align="left" 
-    alt="GitHub stats" 
-    height="200px" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nataliamonteirom&theme=tokyonight&custom_title=tecnologias&langs_count=7&layout=compact" 
-/>
-
+    alt="GitHub Top Languages" 
+    height="200" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nataliamonteirom&theme=tokyonight&custom_title=Tecnologias&langs_count=7&layout=compact" 
+  />
 </p>
 
 <picture align="center">
