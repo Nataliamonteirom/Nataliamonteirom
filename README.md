@@ -116,8 +116,6 @@ Transformando café em código front-end! 💗✨
 
 ---
 
-### 🐍 Little pink snake
-
 <br clear="both"/>
 
 <picture>
